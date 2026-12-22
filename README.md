@@ -28,9 +28,19 @@ curl -fsSL https://github.com/H-xiang-exe/workbench-releases/releases/latest/dow
 
 装好后会自动打开 http://localhost:3100 ，设置访问口令后直接进入。Mac 合盖睡眠时定时任务（早间摘要、推送、飞书同步）不运行，唤醒后补上；也只有这台 Mac 能访问。详见 [使用说明.md](使用说明.md)。
 
+### 装在没有 sudo 的 Linux 上（多人共用的服务器）
+
+全部装在自己的 home 目录，不需要 sudo、不建系统账户：
+
+```bash
+curl -fsSL https://github.com/H-xiang-exe/workbench-releases/releases/latest/download/install-user.sh | bash
+```
+
+程序只监听服务器本机，用 SSH 隧道访问；安装结束时会显示隧道命令和设置链接。
+
 ## 更新
 
-Mac 上运行 `workbench-update`（不需要 sudo）。服务器上：
+Mac 和没有 sudo 的 Linux 上运行 `workbench-update`（不需要 sudo）。用 root 安装的服务器上：
 
 
 ```bash
