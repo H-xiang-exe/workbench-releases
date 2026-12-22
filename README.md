@@ -17,6 +17,8 @@ sudo workbench-passcode        # 设置登录口令
 
 然后在浏览器打开安装结束时显示的地址，用口令登录。
 
+服务器下载 GitHub 文件失败时，可以把 `install.sh` 和 `workbench.tar.gz` 拷到服务器上，执行 `sudo bash install.sh --file workbench.tar.gz`。
+
 ### 装在自己的 Mac 上
 
 不需要 sudo、不需要 Homebrew：
