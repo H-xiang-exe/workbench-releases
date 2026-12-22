@@ -6,6 +6,8 @@
 
 ## 安装
 
+### 装在服务器上（推荐）
+
 需要一台 Ubuntu 24.04 及以上的服务器（2 核 4 GB 够用），用 root 执行：
 
 ```bash
@@ -15,7 +17,21 @@ sudo workbench-passcode        # 设置登录口令
 
 然后在浏览器打开安装结束时显示的地址，用口令登录。
 
+### 装在自己的 Mac 上
+
+不需要 sudo、不需要 Homebrew：
+
+```bash
+curl -fsSL https://github.com/H-xiang-exe/workbench-releases/releases/latest/download/install-mac.sh | bash
+~/.local/bin/workbench-passcode
+```
+
+然后打开 http://localhost:3100 。Mac 合盖睡眠时定时任务（早间摘要、推送、飞书同步）不运行，唤醒后补上；也只有这台 Mac 能访问。详见 [使用说明.md](使用说明.md)。
+
 ## 更新
+
+Mac 上运行 `workbench-update`（不需要 sudo）。服务器上：
+
 
 ```bash
 sudo workbench-update          # 更新到最新版本
