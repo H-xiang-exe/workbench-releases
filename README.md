@@ -12,10 +12,9 @@
 
 ```bash
 curl -fsSL https://github.com/H-xiang-exe/workbench-releases/releases/latest/download/install.sh | sudo bash
-sudo workbench-passcode        # 设置登录口令
 ```
 
-然后在浏览器打开安装结束时显示的地址，用口令登录。
+然后在浏览器打开安装结束时显示的设置链接，设置访问口令后直接进入工作台。飞书等功能进入后在「设置」里配置。
 
 服务器下载 GitHub 文件失败时，可以把 `install.sh` 和 `workbench.tar.gz` 拷到服务器上，执行 `sudo bash install.sh --file workbench.tar.gz`。
 
@@ -25,10 +24,9 @@ sudo workbench-passcode        # 设置登录口令
 
 ```bash
 curl -fsSL https://github.com/H-xiang-exe/workbench-releases/releases/latest/download/install-mac.sh | bash
-~/.local/bin/workbench-passcode
 ```
 
-然后打开 http://localhost:3100 。Mac 合盖睡眠时定时任务（早间摘要、推送、飞书同步）不运行，唤醒后补上；也只有这台 Mac 能访问。详见 [使用说明.md](使用说明.md)。
+装好后会自动打开 http://localhost:3100 ，设置访问口令后直接进入。Mac 合盖睡眠时定时任务（早间摘要、推送、飞书同步）不运行，唤醒后补上；也只有这台 Mac 能访问。详见 [使用说明.md](使用说明.md)。
 
 ## 更新
 
